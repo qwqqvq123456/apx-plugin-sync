@@ -3,39 +3,39 @@
   "platform": "CN_BILIBILI",
   "version": "3.3.0",
   "game_version": "3.3.0",
-  "generated_at": "2026-11-18T16:43:11+08:00",
+  "generated_at": "2026-12-08T14:57:38+08:00",
   "total_files": 4,
-  "total_size": 9384494,
+  "total_size": 9568937,
   "files": [
     {
-      "relative_path": "restore/com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/21b07f52b18434b20781372324ee459f/__data",
+      "relative_path": "restore/com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/405b5bd7e93e784611b3a4e7f17209ab/__data",
       "target_type": "locallow",
-      "target_path": "com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/21b07f52b18434b20781372324ee459f/__data",
-      "sha256": "542b7a5f75a26eebf72e95eec577f3aa26f252731dd7356455d92c78b35e4ed1",
-      "size": 8402014,
+      "target_path": "com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/405b5bd7e93e784611b3a4e7f17209ab/__data",
+      "sha256": "1fee93f247c68415de3283d8f0f8d90cd1330fe68c74e2e4a28fa4a8db6d4051",
+      "size": 8547910,
       "description": "官方原版 Addressables Bundle 备份"
     },
     {
-      "relative_path": "restore/com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/21b07f52b18434b20781372324ee459f/__info",
+      "relative_path": "restore/com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/405b5bd7e93e784611b3a4e7f17209ab/__info",
       "target_type": "locallow",
-      "target_path": "com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/21b07f52b18434b20781372324ee459f/__info",
-      "sha256": "2a15a957785c724cf731e44eba62c312e482f398c3c1f55f421ec27e58120433",
+      "target_path": "com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/405b5bd7e93e784611b3a4e7f17209ab/__info",
+      "sha256": "bf2cbf6cb308d548e5319c917f80444f4c6f877c3fcd8af29db19df58f49095a",
       "size": 23,
       "description": "Addressables 缓存时间戳与元数据信息"
     },
     {
-      "relative_path": "restore/com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/20015cbffae16dbc93e8c960492cf4a6/__data",
+      "relative_path": "restore/com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/2ded6363c72960dd8840a581fc07b51d/__data",
       "target_type": "locallow",
-      "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/20015cbffae16dbc93e8c960492cf4a6/__data",
-      "sha256": "039b65444b52fc360c14085e55b2a924be0bb40f6e55f8969ad8fe6156d2cc62",
-      "size": 982434,
+      "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/2ded6363c72960dd8840a581fc07b51d/__data",
+      "sha256": "8b59e20114fe46f99a4ffaf78c7072c2dd4255a1e54aa5ac2a87d0155fa878bd",
+      "size": 1020981,
       "description": "官方原版 Addressables Bundle 备份"
     },
     {
-      "relative_path": "restore/com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/20015cbffae16dbc93e8c960492cf4a6/__info",
+      "relative_path": "restore/com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/2ded6363c72960dd8840a581fc07b51d/__info",
       "target_type": "locallow",
-      "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/20015cbffae16dbc93e8c960492cf4a6/__info",
-      "sha256": "28edfffcb1ff6680aa75e9b69809a01946b9f92ff62358e70f6e7afe0ab1c080",
+      "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/2ded6363c72960dd8840a581fc07b51d/__info",
+      "sha256": "f8706a53da6a1eaf5b72c9330066b4d0b15fca7165fa9f341ce47d2c0f26b015",
       "size": 23,
       "description": "Addressables 缓存时间戳与元数据信息"
     }

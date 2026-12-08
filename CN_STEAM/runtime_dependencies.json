@@ -9,9 +9,13 @@
     "APX.hooks.dll"
   ],
   "dynamic_driver": null,
-  "native_plugins_require_manual_deployment": [],
-  "native_plugin_directories": [],
-  "native_plugin_directory": "",
+  "native_plugins_require_manual_deployment": [
+    "dependence/native_plugins/hand-watch/windows/x86_64/APXHandWatchCrypto.dll"
+  ],
+  "native_plugin_directories": [
+    "dependence/native_plugins/hand-watch/windows/x86_64"
+  ],
+  "native_plugin_directory": "dependence/native_plugins/hand-watch/windows/x86_64",
   "live2d_core_native_plugin": {
     "file": "Live2DCubismCore.dll",
     "output_relative_path": "dependence/Live2DCubismCore.dll",

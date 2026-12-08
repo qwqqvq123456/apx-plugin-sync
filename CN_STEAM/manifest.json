@@ -3,41 +3,41 @@
   "platform": "CN_STEAM",
   "version": "3.3.0",
   "game_version": "3.3.0",
-  "generated_at": "2026-11-18T16:40:20+08:00",
-  "total_patch_files": 8,
-  "total_patch_size": 12604519,
+  "generated_at": "2026-12-08T14:55:44+08:00",
+  "total_patch_files": 9,
+  "total_patch_size": 13128882,
   "total_restore_files": 4,
-  "total_restore_size": 9388107,
+  "total_restore_size": 9570429,
   "files": [
     {
-      "relative_path": "com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/74ec34421f662150b01741f232d7497c/__data",
+      "relative_path": "com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/d64fd95588946f2e188a58cdf87f0164/__data",
       "target_type": "locallow",
-      "target_path": "com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/74ec34421f662150b01741f232d7497c/__data",
-      "sha256": "8003e673ab6428f7e115815ced9414143f7a3b90852487faad673f3093d08729",
-      "size": 9220820,
+      "target_path": "com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/d64fd95588946f2e188a58cdf87f0164/__data",
+      "sha256": "aa0c4909aec3599b640b36003a5e4ac52e8aaa5a0415c876faf0b58ad957298a",
+      "size": 9447335,
       "description": "APX 补丁 Addressables Bundle 数据"
     },
     {
-      "relative_path": "com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/74ec34421f662150b01741f232d7497c/__info",
+      "relative_path": "com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/d64fd95588946f2e188a58cdf87f0164/__info",
       "target_type": "locallow",
-      "target_path": "com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/74ec34421f662150b01741f232d7497c/__info",
-      "sha256": "a845df1bc3c186aa96f5140c2100e9340e24fec073c2b2d05d6dbc7603fec654",
+      "target_path": "com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/d64fd95588946f2e188a58cdf87f0164/__info",
+      "sha256": "1d766fe5517704c2f6f6ba21f956d2973f5ca08edd4eda48a231ea59214b930b",
       "size": 23,
       "description": "Addressables 缓存时间戳与元数据信息"
     },
     {
-      "relative_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/20015cbffae16dbc93e8c960492cf4a6/__data",
+      "relative_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/2ded6363c72960dd8840a581fc07b51d/__data",
       "target_type": "locallow",
-      "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/20015cbffae16dbc93e8c960492cf4a6/__data",
-      "sha256": "47f009a20be9d6d8abe5858ab811be86af7c4c9776be8f2d608a8ad975c31722",
-      "size": 3060747,
+      "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/2ded6363c72960dd8840a581fc07b51d/__data",
+      "sha256": "61990189e623783e7e7aa9054c44f4f82f1bb827ef72d0db28990bc5203baf84",
+      "size": 3254459,
       "description": "APX 补丁 Addressables Bundle 数据"
     },
     {
-      "relative_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/20015cbffae16dbc93e8c960492cf4a6/__info",
+      "relative_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/2ded6363c72960dd8840a581fc07b51d/__info",
       "target_type": "locallow",
-      "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/20015cbffae16dbc93e8c960492cf4a6/__info",
-      "sha256": "80364ed24d1f6fd9ca2134ac3cec474c286eb5de8c5df83abb96f213cd6f4d7c",
+      "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/2ded6363c72960dd8840a581fc07b51d/__info",
+      "sha256": "1d766fe5517704c2f6f6ba21f956d2973f5ca08edd4eda48a231ea59214b930b",
       "size": 23,
       "description": "Addressables 缓存时间戳与元数据信息"
     },
@@ -69,44 +69,53 @@
       "locallow_target_path": "dependence/apx_modern_assist_ui.bundle"
     },
     {
+      "relative_path": "dependence/native_plugins/hand-watch/windows/x86_64/APXHandWatchCrypto.dll",
+      "target_type": "game_root",
+      "target_path": "Plugins/x86_64/APXHandWatchCrypto.dll",
+      "sha256": "a8d25805c548a13298eec67bfcfeaa6b9ba084851e6d568e9d3e16390611814a",
+      "size": 103936,
+      "description": "原生运行时插件 (APXHandWatchCrypto.dll)",
+      "locallow_target_path": "Plugins/x86_64/APXHandWatchCrypto.dll"
+    },
+    {
       "relative_path": "runtime_dependencies.json",
       "target_type": "locallow",
       "target_path": "runtime_dependencies.json",
-      "sha256": "6a09d0a9d5202986668e961474e37e041cfd99321462fb6e7579539d55fdefe3",
-      "size": 3108,
+      "sha256": "0676b4e6ad256917cc71a264bbf6c71e75e6c123fbca3f1b62d382b974fba359",
+      "size": 3308,
       "description": "APX 运行时程序集与插件依赖清单"
     }
   ],
   "restore_files": [
     {
-      "relative_path": "restore/com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/74ec34421f662150b01741f232d7497c/__data",
+      "relative_path": "restore/com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/d64fd95588946f2e188a58cdf87f0164/__data",
       "target_type": "locallow",
-      "target_path": "com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/74ec34421f662150b01741f232d7497c/__data",
-      "sha256": "9292a1b5d4c743f2edb42d37cdfd76fbd1de806ecf09406e2d64a391b54d68ee",
-      "size": 8405627,
+      "target_path": "com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/d64fd95588946f2e188a58cdf87f0164/__data",
+      "sha256": "52adc917387eabe8cf1bd57bb0f6fa0c8421bc90c3af6d85645569f7001bbfe5",
+      "size": 8549402,
       "description": "官方原版 Addressables Bundle 备份"
     },
     {
-      "relative_path": "restore/com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/74ec34421f662150b01741f232d7497c/__info",
+      "relative_path": "restore/com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/d64fd95588946f2e188a58cdf87f0164/__info",
       "target_type": "locallow",
-      "target_path": "com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/74ec34421f662150b01741f232d7497c/__info",
-      "sha256": "a845df1bc3c186aa96f5140c2100e9340e24fec073c2b2d05d6dbc7603fec654",
+      "target_path": "com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/d64fd95588946f2e188a58cdf87f0164/__info",
+      "sha256": "1d766fe5517704c2f6f6ba21f956d2973f5ca08edd4eda48a231ea59214b930b",
       "size": 23,
       "description": "Addressables 缓存时间戳与元数据信息"
     },
     {
-      "relative_path": "restore/com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/20015cbffae16dbc93e8c960492cf4a6/__data",
+      "relative_path": "restore/com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/2ded6363c72960dd8840a581fc07b51d/__data",
       "target_type": "locallow",
-      "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/20015cbffae16dbc93e8c960492cf4a6/__data",
-      "sha256": "039b65444b52fc360c14085e55b2a924be0bb40f6e55f8969ad8fe6156d2cc62",
-      "size": 982434,
+      "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/2ded6363c72960dd8840a581fc07b51d/__data",
+      "sha256": "8b59e20114fe46f99a4ffaf78c7072c2dd4255a1e54aa5ac2a87d0155fa878bd",
+      "size": 1020981,
       "description": "官方原版 Addressables Bundle 备份"
     },
     {
-      "relative_path": "restore/com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/20015cbffae16dbc93e8c960492cf4a6/__info",
+      "relative_path": "restore/com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/2ded6363c72960dd8840a581fc07b51d/__info",
       "target_type": "locallow",
-      "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/20015cbffae16dbc93e8c960492cf4a6/__info",
-      "sha256": "80364ed24d1f6fd9ca2134ac3cec474c286eb5de8c5df83abb96f213cd6f4d7c",
+      "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/2ded6363c72960dd8840a581fc07b51d/__info",
+      "sha256": "1d766fe5517704c2f6f6ba21f956d2973f5ca08edd4eda48a231ea59214b930b",
       "size": 23,
       "description": "Addressables 缓存时间戳与元数据信息"
     }
