@@ -3,11 +3,11 @@
   "platform": "CN_BILIBILI",
   "version": "3.3.0",
   "game_version": "3.3.0",
-  "generated_at": "2026-12-09T21:18:26+08:00",
+  "generated_at": "2026-12-11T20:43:10+08:00",
   "total_patch_files": 8,
-  "total_patch_size": 13022879,
+  "total_patch_size": 13023143,
   "total_restore_files": 4,
-  "total_restore_size": 9569828,
+  "total_restore_size": 9570324,
   "files": [
     {
       "relative_path": "com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/5baaca2a744bc1a1fd14b2d06d9a1b1d/__data",
@@ -26,18 +26,18 @@
       "description": "Addressables 缓存时间戳与元数据信息"
     },
     {
-      "relative_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/9f88647162bf7f92a8cca5c2f1e51ddc/__data",
+      "relative_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__data",
       "target_type": "locallow",
-      "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/9f88647162bf7f92a8cca5c2f1e51ddc/__data",
-      "sha256": "a3bcfef0d1b3fc16de76a3d2c0501a474b1e2460f7828b23f8b5b61906145163",
-      "size": 3254891,
+      "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__data",
+      "sha256": "37b1eca4306279a8cb09bfc1c68448d1650fe406b4b060b59bdd7255bf0cd04b",
+      "size": 3255155,
       "description": "APX 补丁 Addressables Bundle 数据"
     },
     {
-      "relative_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/9f88647162bf7f92a8cca5c2f1e51ddc/__info",
+      "relative_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__info",
       "target_type": "locallow",
-      "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/9f88647162bf7f92a8cca5c2f1e51ddc/__info",
-      "sha256": "b7e702d2d875fcc66a18b455b48af768663adcf5780b10b63ae6f47718ec9aad",
+      "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__info",
+      "sha256": "16816ea155816175adf0721a79ac5dc54d5dc5662820cd7b10ce843dba810baa",
       "size": 23,
       "description": "Addressables 缓存时间戳与元数据信息"
     },
@@ -95,18 +95,18 @@
       "description": "Addressables 缓存时间戳与元数据信息"
     },
     {
-      "relative_path": "restore/com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/9f88647162bf7f92a8cca5c2f1e51ddc/__data",
+      "relative_path": "restore/com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__data",
       "target_type": "locallow",
-      "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/9f88647162bf7f92a8cca5c2f1e51ddc/__data",
-      "sha256": "c64cbf23f898d9bb6eff423223e76643bad6d87b252b04942ec2fe932c3f3c93",
-      "size": 1021486,
+      "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__data",
+      "sha256": "4a0715c43e6a07bae29a92498c68020070ea73705e4f17dcb31a82975529d181",
+      "size": 1021982,
       "description": "官方原版 Addressables Bundle 备份"
     },
     {
-      "relative_path": "restore/com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/9f88647162bf7f92a8cca5c2f1e51ddc/__info",
+      "relative_path": "restore/com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__info",
       "target_type": "locallow",
-      "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/9f88647162bf7f92a8cca5c2f1e51ddc/__info",
-      "sha256": "b7e702d2d875fcc66a18b455b48af768663adcf5780b10b63ae6f47718ec9aad",
+      "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__info",
+      "sha256": "16816ea155816175adf0721a79ac5dc54d5dc5662820cd7b10ce843dba810baa",
       "size": 23,
       "description": "Addressables 缓存时间戳与元数据信息"
     }

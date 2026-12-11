@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-10T03:14:27+00:00",
+  "generated_at": "2026-12-11T15:17:19+00:00",
   "upstream": {
     "url": "https://cnb.cool/erinilis/apx-plugin-releases.git",
-    "commit": "292ec91e26712366b082566fe679ec7d5faba006",
+    "commit": "ed2046fae658b23adefb527c7f9b3374f24accba",
     "mode": "lite"
   },
   "warnings": [
@@ -18,85 +18,85 @@
       "label": "Android",
       "plugin_version": "3.3.0",
       "game_version": "3.3.0",
-      "generated_at": "2026-12-09T21:13:25+08:00",
+      "generated_at": "2026-12-11T20:42:59+08:00",
       "format_version": "2.0",
-      "manifest_sha256": "ca0eb8f7fa61e40a8adfdc34396c0f7aad5150c98a103f4f23235dddfeb3778c",
+      "manifest_sha256": "545c841fb1fe2c14ad273222a52e40bae6c897bde2bd1c2d2ed838042951ae48",
       "runtime_dependencies_sha256": "480e8dcb88b89c8504b6fa2f8a40806dd3a82bf4bec90014d6e65cba810af976",
       "patch": {
         "files": 8,
-        "bytes": 12779520
+        "bytes": 12779784
       },
       "restore": {
         "files": 4,
-        "bytes": 9327616
+        "bytes": 9328112
       }
     },
     "CN_BILIBILI": {
       "label": "Bilibili",
       "plugin_version": "3.3.0",
       "game_version": "3.3.0",
-      "generated_at": "2026-12-09T21:18:26+08:00",
+      "generated_at": "2026-12-11T20:43:10+08:00",
       "format_version": "2.0",
-      "manifest_sha256": "31702d9db84c6392781190a4b18e7316f191c0a91dcfbc2c58e67ca3b1caa85e",
+      "manifest_sha256": "903597553f7016dccf7cf339ff4430ea7030645767ed8d386e40af13c3f7def4",
       "runtime_dependencies_sha256": "4c969b47f1d2297230a8f96bffe42e83c7b3ab67b70ea1f6c5e3de10b87ebdbc",
       "patch": {
         "files": 8,
-        "bytes": 13022879
+        "bytes": 13023143
       },
       "restore": {
         "files": 4,
-        "bytes": 9569828
+        "bytes": 9570324
       }
     },
     "CN_STEAM": {
       "label": "Steam 国服",
       "plugin_version": "3.3.0",
       "game_version": "3.3.0",
-      "generated_at": "2026-12-09T21:14:59+08:00",
+      "generated_at": "2026-12-11T20:43:03+08:00",
       "format_version": "2.0",
-      "manifest_sha256": "c256b5acfa84ce88d8e9577d91c9aaf5ee00c267b20ec582e811bf6806a85833",
+      "manifest_sha256": "60ff1b490da228681bb1ffd094e483dbc965db423e32f480d6f8080d5a1b4525",
       "runtime_dependencies_sha256": "4423ee1521086c9f1f86a219c35de4909120031f9b056f16619ed3f50795a37e",
       "patch": {
         "files": 9,
-        "bytes": 13129709
+        "bytes": 13129973
       },
       "restore": {
         "files": 4,
-        "bytes": 9570681
+        "bytes": 9571177
       }
     },
     "CN_TAPTAP": {
       "label": "TapTap",
       "plugin_version": "3.3.0",
       "game_version": "3.3.0",
-      "generated_at": "2026-12-09T21:16:43+08:00",
+      "generated_at": "2026-12-11T20:43:06+08:00",
       "format_version": "2.0",
-      "manifest_sha256": "f1f22da6f186c36e07b6deb5eae8876636b0268206d55a1627813611011ca9b3",
+      "manifest_sha256": "b7931bc02da06402c44cd9c187e52e7eedd40a08eb1ca521b4f5a12decce8604",
       "runtime_dependencies_sha256": "cb996526e9f6d4cf18925e3c435b720f020c79afd6bb5b1fb3208b10e32d76b6",
       "patch": {
         "files": 8,
-        "bytes": 13044837
+        "bytes": 13045101
       },
       "restore": {
         "files": 4,
-        "bytes": 9595676
+        "bytes": 9596172
       }
     },
     "CN_WEGAME": {
       "label": "WeGame",
       "plugin_version": "3.3.0",
       "game_version": "3.3.0",
-      "generated_at": "2026-12-09T21:20:20+08:00",
+      "generated_at": "2026-12-11T20:43:14+08:00",
       "format_version": "2.0",
-      "manifest_sha256": "11085e39e384fbe0906f0ba194ff7b90eb66b3beaeff0f2529d80f96787e19f1",
+      "manifest_sha256": "2f4dfc0f08341f2fbb8c555ff5e9d63208b5a12cc4d378fbeb1d3e09086d0f9c",
       "runtime_dependencies_sha256": "bc29cd4d973a159ce0456f8c8c0686b7e7c27d9cdb5f346893586167165bfd74",
       "patch": {
         "files": 8,
-        "bytes": 13023075
+        "bytes": 13023339
       },
       "restore": {
         "files": 4,
-        "bytes": 9570193
+        "bytes": 9570689
       }
     }
   }

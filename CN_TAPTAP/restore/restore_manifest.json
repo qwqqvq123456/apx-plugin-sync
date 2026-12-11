@@ -3,9 +3,9 @@
   "platform": "CN_TAPTAP",
   "version": "3.3.0",
   "game_version": "3.3.0",
-  "generated_at": "2026-12-09T21:16:43+08:00",
+  "generated_at": "2026-12-11T20:43:06+08:00",
   "total_files": 4,
-  "total_size": 9595676,
+  "total_size": 9596172,
   "files": [
     {
       "relative_path": "restore/com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/21b6f31350dfdc781d667b51e0893cea/__data",
@@ -24,18 +24,18 @@
       "description": "Addressables 缓存时间戳与元数据信息"
     },
     {
-      "relative_path": "restore/com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/9f88647162bf7f92a8cca5c2f1e51ddc/__data",
+      "relative_path": "restore/com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__data",
       "target_type": "locallow",
-      "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/9f88647162bf7f92a8cca5c2f1e51ddc/__data",
-      "sha256": "c64cbf23f898d9bb6eff423223e76643bad6d87b252b04942ec2fe932c3f3c93",
-      "size": 1021486,
+      "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__data",
+      "sha256": "4a0715c43e6a07bae29a92498c68020070ea73705e4f17dcb31a82975529d181",
+      "size": 1021982,
       "description": "官方原版 Addressables Bundle 备份"
     },
     {
-      "relative_path": "restore/com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/9f88647162bf7f92a8cca5c2f1e51ddc/__info",
+      "relative_path": "restore/com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__info",
       "target_type": "locallow",
-      "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/9f88647162bf7f92a8cca5c2f1e51ddc/__info",
-      "sha256": "b3f3469331ea9f77e13a6e9381c2c488c5617e393aacf926b783a9c19fb6e186",
+      "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__info",
+      "sha256": "43ff125612b0bd6742fb062a5c746f1f254e1a73d73b95f0ead9e248b102ed91",
       "size": 23,
       "description": "Addressables 缓存时间戳与元数据信息"
     }
