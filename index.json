@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-11T15:17:19+00:00",
+  "generated_at": "2026-12-17T22:11:25+00:00",
   "upstream": {
     "url": "https://cnb.cool/erinilis/apx-plugin-releases.git",
-    "commit": "ed2046fae658b23adefb527c7f9b3374f24accba",
+    "commit": "5e11e3ac7c0f861a9f8a80bb3dccc3317888e51b",
     "mode": "lite"
   },
   "warnings": [
@@ -59,6 +59,23 @@
       "patch": {
         "files": 9,
         "bytes": 13129973
+      },
+      "restore": {
+        "files": 4,
+        "bytes": 9571177
+      }
+    },
+    "CN_STEAM_TEST": {
+      "label": "CN_STEAM_TEST",
+      "plugin_version": "3.3.0",
+      "game_version": "3.3.0",
+      "generated_at": "2026-12-18T01:18:57+08:00",
+      "format_version": "2.0",
+      "manifest_sha256": "e2cdffb283379997d06b914fb732f7d5b166b75fd3c684b9d81e58c03f6cf10c",
+      "runtime_dependencies_sha256": "6e90f8df2f16148ded5d495e5421b9987cd0262424932930289cc87caaf8c667",
+      "patch": {
+        "files": 7,
+        "bytes": 13014700
       },
       "restore": {
         "files": 4,

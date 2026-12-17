@@ -1,0 +1,110 @@
+{
+  "format_version": "2.0",
+  "platform": "CN_STEAM_TEST",
+  "version": "3.3.0",
+  "game_version": "3.3.0",
+  "generated_at": "2026-12-18T01:18:57+08:00",
+  "total_patch_files": 7,
+  "total_patch_size": 13014700,
+  "total_restore_files": 4,
+  "total_restore_size": 9571177,
+  "files": [
+    {
+      "relative_path": "com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/3ea3c8796212646fb0c7cfa36f9e0b46/__data",
+      "target_type": "locallow",
+      "target_path": "com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/3ea3c8796212646fb0c7cfa36f9e0b46/__data",
+      "sha256": "d7df5ee2b7f155f9681ff7ac84e413dcabdb14fe237b70aa1c76e7535197637b",
+      "size": 9620816,
+      "description": "APX 补丁 Addressables Bundle 数据"
+    },
+    {
+      "relative_path": "com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/3ea3c8796212646fb0c7cfa36f9e0b46/__info",
+      "target_type": "locallow",
+      "target_path": "com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/3ea3c8796212646fb0c7cfa36f9e0b46/__info",
+      "sha256": "a1d7cf12f3c7172c8f229b856fb17e8c71007a854c80ae0687e1f3d08d118183",
+      "size": 23,
+      "description": "Addressables 缓存时间戳与元数据信息"
+    },
+    {
+      "relative_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__data",
+      "target_type": "locallow",
+      "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__data",
+      "sha256": "acc5eec484cf63352dcf369e24bfbb63d9851b9c4300e41c55bb56ebb0b8db9f",
+      "size": 3255155,
+      "description": "APX 补丁 Addressables Bundle 数据"
+    },
+    {
+      "relative_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__info",
+      "target_type": "locallow",
+      "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__info",
+      "sha256": "a1d7cf12f3c7172c8f229b856fb17e8c71007a854c80ae0687e1f3d08d118183",
+      "size": 23,
+      "description": "Addressables 缓存时间戳与元数据信息"
+    },
+    {
+      "relative_path": "dependence/apx_modern_assist_ui.bundle",
+      "target_type": "game_root",
+      "target_path": "dependence/apx_modern_assist_ui.bundle",
+      "sha256": "0bf46c0fbfbfd5dacf360cd00059dd7de44aa68d68243a0054cc3ce8c973d2da",
+      "size": 31928,
+      "description": "APX 现代 uGUI 功能助手悬浮球与界面依赖资源包",
+      "locallow_target_path": "dependence/apx_modern_assist_ui.bundle"
+    },
+    {
+      "relative_path": "dependence/native_plugins/hand-watch/windows/x86_64/APXHandWatchCrypto.dll",
+      "target_type": "game_root",
+      "target_path": "Plugins/x86_64/APXHandWatchCrypto.dll",
+      "sha256": "a8d25805c548a13298eec67bfcfeaa6b9ba084851e6d568e9d3e16390611814a",
+      "size": 103936,
+      "description": "原生运行时插件 (APXHandWatchCrypto.dll)",
+      "locallow_target_path": "Plugins/x86_64/APXHandWatchCrypto.dll"
+    },
+    {
+      "relative_path": "runtime_dependencies.json",
+      "target_type": "locallow",
+      "target_path": "runtime_dependencies.json",
+      "sha256": "6e90f8df2f16148ded5d495e5421b9987cd0262424932930289cc87caaf8c667",
+      "size": 2819,
+      "description": "APX 运行时程序集与插件依赖清单"
+    }
+  ],
+  "restore_files": [
+    {
+      "relative_path": "restore/com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/3ea3c8796212646fb0c7cfa36f9e0b46/__data",
+      "target_type": "locallow",
+      "target_path": "com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/3ea3c8796212646fb0c7cfa36f9e0b46/__data",
+      "sha256": "06c83b0c5154e5bd07479cac47d2caaef6b7b9fd3f3fe2692e6744c2ea42ed5d",
+      "size": 8549149,
+      "description": "官方原版 Addressables Bundle 备份"
+    },
+    {
+      "relative_path": "restore/com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/3ea3c8796212646fb0c7cfa36f9e0b46/__info",
+      "target_type": "locallow",
+      "target_path": "com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/3ea3c8796212646fb0c7cfa36f9e0b46/__info",
+      "sha256": "a1d7cf12f3c7172c8f229b856fb17e8c71007a854c80ae0687e1f3d08d118183",
+      "size": 23,
+      "description": "Addressables 缓存时间戳与元数据信息"
+    },
+    {
+      "relative_path": "restore/com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__data",
+      "target_type": "locallow",
+      "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__data",
+      "sha256": "4a0715c43e6a07bae29a92498c68020070ea73705e4f17dcb31a82975529d181",
+      "size": 1021982,
+      "description": "官方原版 Addressables Bundle 备份"
+    },
+    {
+      "relative_path": "restore/com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__info",
+      "target_type": "locallow",
+      "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__info",
+      "sha256": "a1d7cf12f3c7172c8f229b856fb17e8c71007a854c80ae0687e1f3d08d118183",
+      "size": 23,
+      "description": "Addressables 缓存时间戳与元数据信息"
+    }
+  ],
+  "deployment_guide": {
+    "locallow_description": "部署到游戏 LocalLow 数据缓存目录 (例如 %USERPROFILE%/AppData/LocalLow/Starry/AstralParty_CN/)",
+    "game_root_description": "部署到游戏可执行文件安装主根目录 (例如 Steam 游戏目录)",
+    "dependence_path": "dependence/apx_modern_assist_ui.bundle"
+  }
+}

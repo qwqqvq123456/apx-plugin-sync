@@ -1,0 +1,43 @@
+{
+  "format_version": "2.0",
+  "platform": "CN_STEAM_TEST",
+  "version": "3.3.0",
+  "game_version": "3.3.0",
+  "generated_at": "2026-12-18T01:18:57+08:00",
+  "total_files": 4,
+  "total_size": 9571177,
+  "files": [
+    {
+      "relative_path": "restore/com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/3ea3c8796212646fb0c7cfa36f9e0b46/__data",
+      "target_type": "locallow",
+      "target_path": "com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/3ea3c8796212646fb0c7cfa36f9e0b46/__data",
+      "sha256": "06c83b0c5154e5bd07479cac47d2caaef6b7b9fd3f3fe2692e6744c2ea42ed5d",
+      "size": 8549149,
+      "description": "官方原版 Addressables Bundle 备份"
+    },
+    {
+      "relative_path": "restore/com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/3ea3c8796212646fb0c7cfa36f9e0b46/__info",
+      "target_type": "locallow",
+      "target_path": "com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/3ea3c8796212646fb0c7cfa36f9e0b46/__info",
+      "sha256": "a1d7cf12f3c7172c8f229b856fb17e8c71007a854c80ae0687e1f3d08d118183",
+      "size": 23,
+      "description": "Addressables 缓存时间戳与元数据信息"
+    },
+    {
+      "relative_path": "restore/com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__data",
+      "target_type": "locallow",
+      "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__data",
+      "sha256": "4a0715c43e6a07bae29a92498c68020070ea73705e4f17dcb31a82975529d181",
+      "size": 1021982,
+      "description": "官方原版 Addressables Bundle 备份"
+    },
+    {
+      "relative_path": "restore/com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__info",
+      "target_type": "locallow",
+      "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__info",
+      "sha256": "a1d7cf12f3c7172c8f229b856fb17e8c71007a854c80ae0687e1f3d08d118183",
+      "size": 23,
+      "description": "Addressables 缓存时间戳与元数据信息"
+    }
+  ]
+}
