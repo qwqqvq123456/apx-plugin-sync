@@ -3,7 +3,7 @@
   "platform": "CN_STEAM_TEST",
   "version": "3.3.0",
   "game_version": "3.3.0",
-  "generated_at": "2026-12-18T01:18:57+08:00",
+  "generated_at": "2026-12-20T22:00:25+08:00",
   "total_files": 4,
   "total_size": 9571177,
   "files": [
@@ -19,7 +19,7 @@
       "relative_path": "restore/com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/3ea3c8796212646fb0c7cfa36f9e0b46/__info",
       "target_type": "locallow",
       "target_path": "com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/3ea3c8796212646fb0c7cfa36f9e0b46/__info",
-      "sha256": "a1d7cf12f3c7172c8f229b856fb17e8c71007a854c80ae0687e1f3d08d118183",
+      "sha256": "0f454d2d2b610a9de44dcd1c82b0b6d3445f740c28097c0262917314d660a2d9",
       "size": 23,
       "description": "Addressables 缓存时间戳与元数据信息"
     },
@@ -35,7 +35,7 @@
       "relative_path": "restore/com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__info",
       "target_type": "locallow",
       "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__info",
-      "sha256": "a1d7cf12f3c7172c8f229b856fb17e8c71007a854c80ae0687e1f3d08d118183",
+      "sha256": "0f454d2d2b610a9de44dcd1c82b0b6d3445f740c28097c0262917314d660a2d9",
       "size": 23,
       "description": "Addressables 缓存时间戳与元数据信息"
     }
