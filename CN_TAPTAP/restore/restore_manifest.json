@@ -3,7 +3,7 @@
   "platform": "CN_TAPTAP",
   "version": "3.3.0",
   "game_version": "3.3.0",
-  "generated_at": "2026-12-11T20:43:06+08:00",
+  "generated_at": "2026-12-31T07:42:49+08:00",
   "total_files": 4,
   "total_size": 9596172,
   "files": [
@@ -19,7 +19,7 @@
       "relative_path": "restore/com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/21b6f31350dfdc781d667b51e0893cea/__info",
       "target_type": "locallow",
       "target_path": "com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/21b6f31350dfdc781d667b51e0893cea/__info",
-      "sha256": "08e0bd46b750fff2e1dcc2ef64ac1e0928b0270009107869a311536acf4bb1f0",
+      "sha256": "1ae5a90c51d537f4e0aa3c90cba0e97a1c53b7d45793a41b496692b8002a9fcf",
       "size": 23,
       "description": "Addressables 缓存时间戳与元数据信息"
     },
@@ -35,7 +35,7 @@
       "relative_path": "restore/com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__info",
       "target_type": "locallow",
       "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__info",
-      "sha256": "43ff125612b0bd6742fb062a5c746f1f254e1a73d73b95f0ead9e248b102ed91",
+      "sha256": "1ae5a90c51d537f4e0aa3c90cba0e97a1c53b7d45793a41b496692b8002a9fcf",
       "size": 23,
       "description": "Addressables 缓存时间戳与元数据信息"
     }

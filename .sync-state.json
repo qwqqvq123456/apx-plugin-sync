@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "upstream_commit": "755eef2e3a517d62865173d0efbdb0b746132f1b",
-  "synced_at": "2026-12-20T21:42:24+00:00",
+  "upstream_commit": "f0ad92a85c91fd36d63aebd8f1675dcae753e05e",
+  "synced_at": "2026-12-31T06:37:29+00:00",
   "platforms": {
     "CN_ANDROID": {
       "label": "Android",
       "plugin_version": "3.3.0",
       "game_version": "3.3.0",
-      "generated_at": "2026-12-11T20:42:59+08:00",
+      "generated_at": "2026-12-31T07:37:58+08:00",
       "format_version": "2.0",
-      "manifest_sha256": "545c841fb1fe2c14ad273222a52e40bae6c897bde2bd1c2d2ed838042951ae48",
+      "manifest_sha256": "39192b740d6deedc9aec39491d44bb626cd72e8cc8d63e4b8aa795ff7536f594",
       "runtime_dependencies_sha256": "480e8dcb88b89c8504b6fa2f8a40806dd3a82bf4bec90014d6e65cba810af976",
       "patch": {
         "files": 8,
-        "bytes": 12779784
+        "bytes": 13249207
       },
       "restore": {
         "files": 4,
@@ -24,13 +24,13 @@
       "label": "Bilibili",
       "plugin_version": "3.3.0",
       "game_version": "3.3.0",
-      "generated_at": "2026-12-11T20:43:10+08:00",
+      "generated_at": "2026-12-31T07:45:02+08:00",
       "format_version": "2.0",
-      "manifest_sha256": "903597553f7016dccf7cf339ff4430ea7030645767ed8d386e40af13c3f7def4",
+      "manifest_sha256": "e133be1dd548d5b7f797c47703d7180cf54b6eed69cb5068a74f0fa15c32753e",
       "runtime_dependencies_sha256": "4c969b47f1d2297230a8f96bffe42e83c7b3ab67b70ea1f6c5e3de10b87ebdbc",
       "patch": {
         "files": 8,
-        "bytes": 13023143
+        "bytes": 13489511
       },
       "restore": {
         "files": 4,
@@ -41,30 +41,13 @@
       "label": "Steam 国服",
       "plugin_version": "3.3.0",
       "game_version": "3.3.0",
-      "generated_at": "2026-12-11T20:43:03+08:00",
+      "generated_at": "2026-12-31T07:40:26+08:00",
       "format_version": "2.0",
-      "manifest_sha256": "60ff1b490da228681bb1ffd094e483dbc965db423e32f480d6f8080d5a1b4525",
+      "manifest_sha256": "31835aceb565058a87b0a10cab39611c85e05c6833bfa923137730bfd0c123e1",
       "runtime_dependencies_sha256": "4423ee1521086c9f1f86a219c35de4909120031f9b056f16619ed3f50795a37e",
       "patch": {
         "files": 9,
-        "bytes": 13129973
-      },
-      "restore": {
-        "files": 4,
-        "bytes": 9571177
-      }
-    },
-    "CN_STEAM_TEST": {
-      "label": "CN_STEAM_TEST",
-      "plugin_version": "3.3.0",
-      "game_version": "3.3.0",
-      "generated_at": "2026-12-20T22:00:25+08:00",
-      "format_version": "2.0",
-      "manifest_sha256": "cbd3474ef861763f7968db830b8fda79889d82db842cb8b8426636b1669608cc",
-      "runtime_dependencies_sha256": "6e90f8df2f16148ded5d495e5421b9987cd0262424932930289cc87caaf8c667",
-      "patch": {
-        "files": 7,
-        "bytes": 13032511
+        "bytes": 13600669
       },
       "restore": {
         "files": 4,
@@ -75,13 +58,13 @@
       "label": "TapTap",
       "plugin_version": "3.3.0",
       "game_version": "3.3.0",
-      "generated_at": "2026-12-11T20:43:06+08:00",
+      "generated_at": "2026-12-31T07:42:49+08:00",
       "format_version": "2.0",
-      "manifest_sha256": "b7931bc02da06402c44cd9c187e52e7eedd40a08eb1ca521b4f5a12decce8604",
+      "manifest_sha256": "9130ca55e89e85a1179cc4af1453ce85e983cc4815dec2b8134db1f3bbf73266",
       "runtime_dependencies_sha256": "cb996526e9f6d4cf18925e3c435b720f020c79afd6bb5b1fb3208b10e32d76b6",
       "patch": {
         "files": 8,
-        "bytes": 13045101
+        "bytes": 13514916
       },
       "restore": {
         "files": 4,
@@ -92,13 +75,13 @@
       "label": "WeGame",
       "plugin_version": "3.3.0",
       "game_version": "3.3.0",
-      "generated_at": "2026-12-11T20:43:14+08:00",
+      "generated_at": "2026-12-31T07:47:37+08:00",
       "format_version": "2.0",
-      "manifest_sha256": "2f4dfc0f08341f2fbb8c555ff5e9d63208b5a12cc4d378fbeb1d3e09086d0f9c",
+      "manifest_sha256": "7bd173b5a8ae182e6035fc16622c968f3f56fcb0b7e7c9dba34f572b81c36325",
       "runtime_dependencies_sha256": "bc29cd4d973a159ce0456f8c8c0686b7e7c27d9cdb5f346893586167165bfd74",
       "patch": {
         "files": 8,
-        "bytes": 13023339
+        "bytes": 13490165
       },
       "restore": {
         "files": 4,

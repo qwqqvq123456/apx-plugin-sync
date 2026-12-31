@@ -3,9 +3,9 @@
   "platform": "CN_BILIBILI",
   "version": "3.3.0",
   "game_version": "3.3.0",
-  "generated_at": "2026-12-11T20:43:10+08:00",
+  "generated_at": "2026-12-31T07:45:02+08:00",
   "total_patch_files": 8,
-  "total_patch_size": 13023143,
+  "total_patch_size": 13489511,
   "total_restore_files": 4,
   "total_restore_size": 9570324,
   "files": [
@@ -13,15 +13,15 @@
       "relative_path": "com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/5baaca2a744bc1a1fd14b2d06d9a1b1d/__data",
       "target_type": "locallow",
       "target_path": "com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/5baaca2a744bc1a1fd14b2d06d9a1b1d/__data",
-      "sha256": "f8fd6a88eeec3064e5d0b19a5cc1028f9edbabc6c82e91472320a4c7d609345b",
-      "size": 9445033,
+      "sha256": "c00eb6c619abd2bfa935c5e5cf02e164a281d0ddad7cb4a2327e5de0e657d309",
+      "size": 9911401,
       "description": "APX 补丁 Addressables Bundle 数据"
     },
     {
       "relative_path": "com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/5baaca2a744bc1a1fd14b2d06d9a1b1d/__info",
       "target_type": "locallow",
       "target_path": "com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/5baaca2a744bc1a1fd14b2d06d9a1b1d/__info",
-      "sha256": "9f08556df286ed8f9549c10e83ad750da0f59f7a5fea51e0d19b8d708c9d8927",
+      "sha256": "95ab5f576208d6850b9b267ef4c2172409f9929e04c355a22d23aa2502ba202f",
       "size": 23,
       "description": "Addressables 缓存时间戳与元数据信息"
     },
@@ -29,7 +29,7 @@
       "relative_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__data",
       "target_type": "locallow",
       "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__data",
-      "sha256": "37b1eca4306279a8cb09bfc1c68448d1650fe406b4b060b59bdd7255bf0cd04b",
+      "sha256": "ed02b205972ce4148131f823a798d436b46120c75f08c2d915b0109a628ab38a",
       "size": 3255155,
       "description": "APX 补丁 Addressables Bundle 数据"
     },
@@ -37,7 +37,7 @@
       "relative_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__info",
       "target_type": "locallow",
       "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__info",
-      "sha256": "16816ea155816175adf0721a79ac5dc54d5dc5662820cd7b10ce843dba810baa",
+      "sha256": "037407fadf30d2fb3e4374bf45f8c1635fde3ffe9793788267d8e0b0fcd935c6",
       "size": 23,
       "description": "Addressables 缓存时间戳与元数据信息"
     },
@@ -90,7 +90,7 @@
       "relative_path": "restore/com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/5baaca2a744bc1a1fd14b2d06d9a1b1d/__info",
       "target_type": "locallow",
       "target_path": "com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/5baaca2a744bc1a1fd14b2d06d9a1b1d/__info",
-      "sha256": "9f08556df286ed8f9549c10e83ad750da0f59f7a5fea51e0d19b8d708c9d8927",
+      "sha256": "95ab5f576208d6850b9b267ef4c2172409f9929e04c355a22d23aa2502ba202f",
       "size": 23,
       "description": "Addressables 缓存时间戳与元数据信息"
     },
@@ -106,7 +106,7 @@
       "relative_path": "restore/com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__info",
       "target_type": "locallow",
       "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__info",
-      "sha256": "16816ea155816175adf0721a79ac5dc54d5dc5662820cd7b10ce843dba810baa",
+      "sha256": "037407fadf30d2fb3e4374bf45f8c1635fde3ffe9793788267d8e0b0fcd935c6",
       "size": 23,
       "description": "Addressables 缓存时间戳与元数据信息"
     }

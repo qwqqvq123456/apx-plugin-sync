@@ -3,7 +3,7 @@
   "platform": "CN_WEGAME",
   "version": "3.3.0",
   "game_version": "3.3.0",
-  "generated_at": "2026-12-11T20:43:14+08:00",
+  "generated_at": "2026-12-31T07:47:37+08:00",
   "total_files": 4,
   "total_size": 9570689,
   "files": [
@@ -19,7 +19,7 @@
       "relative_path": "restore/com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/e4f4ba8c9e57bab7169335335050ae86/__info",
       "target_type": "locallow",
       "target_path": "com.unity.addressables/AssetBundles/57a198703b66364d5420d39c0d251747/e4f4ba8c9e57bab7169335335050ae86/__info",
-      "sha256": "f678689f56a7e6d0af24faa8cd98988f00cdec8bf6890fc232b855611284a31d",
+      "sha256": "d72d5215c067c7927616bfefeca37b8fc760bfae5421e9022415d1dcf1ee3939",
       "size": 23,
       "description": "Addressables 缓存时间戳与元数据信息"
     },
@@ -35,7 +35,7 @@
       "relative_path": "restore/com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__info",
       "target_type": "locallow",
       "target_path": "com.unity.addressables/AssetBundles/be8a6f7fa87357b26096b5a0ada25e0b/c93e0fa9c3853eb790aaf14223731604/__info",
-      "sha256": "acc02b143c3586bf9262917c825895c3c521d7069ab5443defce63b77602061d",
+      "sha256": "632910637536b7331636ee59f16442a7e4377a3d6c605bf47edaf65f3faa4daa",
       "size": 23,
       "description": "Addressables 缓存时间戳与元数据信息"
     }
